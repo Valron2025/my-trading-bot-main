@@ -1,0 +1,2318 @@
+{
+  "timestamp": "2026-08-22T10:32:51.814683",
+  "summary": {
+    "total_checks": 0,
+    "passed": 0,
+    "failed": 0
+  },
+  "issues": [],
+  "book_compliance": {
+    "Второй эшелон защиты": true,
+    "Контроль по ТФ": true,
+    "Три правила трейдера": true,
+    "Вход по дельте": true,
+    "Система без параметров": false,
+    "Скользящий стоп": false,
+    "Динамическая нарезка": true,
+    "Единый параметр риска": true
+  },
+  "files": [
+    {
+      "path": "analyze_project.py",
+      "is_importable": false,
+      "classes": 4,
+      "methods": 7,
+      "functions": 10
+    },
+    {
+      "path": "app.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 32
+    },
+    {
+      "path": "bot_diagnostic.py",
+      "is_importable": false,
+      "classes": 7,
+      "methods": 17,
+      "functions": 19
+    },
+    {
+      "path": "check_book_compliance.py",
+      "is_importable": false,
+      "classes": 3,
+      "methods": 2,
+      "functions": 13
+    },
+    {
+      "path": "gunicorn.conf.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\base_service.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\conftest.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\examples\\all_candles.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_all_candles.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_client.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_get_candles_with_limit.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_get_insider_deals.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_get_last_prices.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_get_market_values.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_get_orders.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_get_risk_rates.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_get_sandbox_max_lots.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_get_signals.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_get_strategies.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_get_tech_analysis.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_get_trading_statuses.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_indicatives.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_instrument_favorites.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_operations_stream.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_order_state_stream.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_post_order_async.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_retrying_client.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\async_stream_client.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\examples\\cancel_orders.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\client.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\download_all_candles.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\easy_async_stream_client.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\easy_stream_client.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_active_orders.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_candles_with_limit.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_last_prices.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_last_trades.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_market_values.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_operations_by_cursor.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_orders.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_risk_rates.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_sandbox_max_lots.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_signals.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_strategies.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_tech_analysis.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\get_trading_statuses.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\examples\\instrument_cache.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instrument_cache_warmup.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\async_get_asset_reports.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\async_get_assets.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\async_get_bond_events.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\async_get_bonds.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\async_get_consensus_forecasts.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\async_get_forecast_by.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\async_news.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\async_structured_notes.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\async_structured_notes_by.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_asset_fundamentals.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_asset_reports.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_assets.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_bond_events.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_bonds.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_brands.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_consensus_forecasts.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_dfa_by.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_dfas.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_forecast_by.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_insider_deals.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\get_news.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\indicatives.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\instrument_favorites.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\instrument_find_by_ticker.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\instruments.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\options.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\structured_notes.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\instruments\\structured_notes_by.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\logger.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\market_order_stop_order.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\examples\\max_lots.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\open_sandbox_account.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\operations_stream.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\order_price.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\order_state_stream.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\porfolio_stream_client.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\positions_stream.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\post_order.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\post_order_async.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\retrying_client.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\examples\\sandbox\\async_sandbox_get_order_price.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\examples\\sandbox\\sandbox_cancel_stop_order.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\examples\\sandbox\\sandbox_get_accounts.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\sandbox\\sandbox_get_order_price.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\examples\\sandbox\\sandbox_get_stop_orders.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\examples\\sandbox\\sandbox_post_stop_order.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\examples\\sandbox_client.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\strategies\\moving_average.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\stream_client.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\examples\\trailing_stop.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\users\\async_currency_transfer.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\users\\async_get_bank_accounts.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\users\\async_pay_in.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\users\\currency_transfer.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\users\\get_bank_accounts.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\users\\get_user_info.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\users\\pay_in.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\wiseplat_cancel_all_stop_orders.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\wiseplat_create_take_profit_stop_order.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\wiseplat_get_figi_for_ticker.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\examples\\wiseplat_live_strategy_print_ohlcv.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 5,
+      "functions": 6
+    },
+    {
+      "path": "invest-python-master\\examples\\wiseplat_set_get_sandbox_balance.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\scripts\\download_protos.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 7
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\__main__.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\annotation_generator.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\base_generators.py",
+      "is_importable": false,
+      "classes": 5,
+      "methods": 6,
+      "functions": 6
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\base_service_source_generator.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 2,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\constants.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\enum_generator.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 2,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\file_generator.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 3,
+      "functions": 3
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\generators_of_async_methods.py",
+      "is_importable": false,
+      "classes": 5,
+      "methods": 5,
+      "functions": 7
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\generators_of_sync_methods.py",
+      "is_importable": false,
+      "classes": 5,
+      "methods": 7,
+      "functions": 7
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\imports_resolver.py",
+      "is_importable": false,
+      "classes": 2,
+      "methods": 8,
+      "functions": 8
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\message_class_field_generator.py",
+      "is_importable": false,
+      "classes": 3,
+      "methods": 12,
+      "functions": 12
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\package_generator.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 4,
+      "functions": 4
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\service_generators.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 4,
+      "functions": 4
+    },
+    {
+      "path": "invest-python-master\\scripts\\generate_models\\code_generators\\service_method_generator.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 2,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\scripts\\noxfile.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\scripts\\update_issue_templates.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\scripts\\update_package_version.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\scripts\\version.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 6
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\_error_hub.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 10
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\_errors.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 12
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\_grpc_helpers.py",
+      "is_importable": false,
+      "classes": 5,
+      "methods": 3,
+      "functions": 29
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\async_services.py",
+      "is_importable": false,
+      "classes": 12,
+      "methods": 111,
+      "functions": 111
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\caching\\instruments_cache\\cache.py",
+      "is_importable": false,
+      "classes": 2,
+      "methods": 4,
+      "functions": 8
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\caching\\market_data_cache\\cache.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 7,
+      "functions": 7
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\caching\\market_data_cache\\cache_settings.py",
+      "is_importable": false,
+      "classes": 3,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\caching\\market_data_cache\\datetime_range.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\caching\\market_data_cache\\instrument_date_range_market_data.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\caching\\market_data_cache\\instrument_market_data_storage.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 21,
+      "functions": 21
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\caching\\market_data_cache\\interface.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 2,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\caching\\market_data_cache\\serialization.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\caching\\overrides.py",
+      "is_importable": false,
+      "classes": 4,
+      "methods": 1,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\candle_getter_protocol.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\channels.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 4
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\clients.py",
+      "is_importable": false,
+      "classes": 2,
+      "methods": 6,
+      "functions": 6
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\constants.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\exceptions.py",
+      "is_importable": false,
+      "classes": 7,
+      "methods": 2,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\_quotation_patch.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 10
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\base_service.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\common.py",
+      "is_importable": false,
+      "classes": 16,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\common_pb2.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\common_pb2_grpc.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\google\\api\\field_behavior.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\google\\api\\field_behavior_pb2.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\google\\api\\field_behavior_pb2_grpc.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\instruments.py",
+      "is_importable": false,
+      "classes": 143,
+      "methods": 98,
+      "functions": 98
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\instruments_pb2.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\instruments_pb2_grpc.py",
+      "is_importable": false,
+      "classes": 3,
+      "methods": 87,
+      "functions": 88
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\marketdata.py",
+      "is_importable": false,
+      "classes": 75,
+      "methods": 32,
+      "functions": 32
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\marketdata_pb2.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\marketdata_pb2_grpc.py",
+      "is_importable": false,
+      "classes": 6,
+      "methods": 24,
+      "functions": 26
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\operations.py",
+      "is_importable": false,
+      "classes": 59,
+      "methods": 21,
+      "functions": 21
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\operations_pb2.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\operations_pb2_grpc.py",
+      "is_importable": false,
+      "classes": 6,
+      "methods": 22,
+      "functions": 24
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\orders.py",
+      "is_importable": false,
+      "classes": 41,
+      "methods": 21,
+      "functions": 21
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\orders_pb2.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\orders_pb2_grpc.py",
+      "is_importable": false,
+      "classes": 6,
+      "methods": 22,
+      "functions": 24
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\sandbox.py",
+      "is_importable": false,
+      "classes": 8,
+      "methods": 40,
+      "functions": 40
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\sandbox_pb2.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\sandbox_pb2_grpc.py",
+      "is_importable": false,
+      "classes": 3,
+      "methods": 41,
+      "functions": 42
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\schemas.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\signals.py",
+      "is_importable": false,
+      "classes": 11,
+      "methods": 4,
+      "functions": 4
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\signals_pb2.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\signals_pb2_grpc.py",
+      "is_importable": false,
+      "classes": 3,
+      "methods": 5,
+      "functions": 6
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\stoporders.py",
+      "is_importable": false,
+      "classes": 19,
+      "methods": 7,
+      "functions": 7
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\stoporders_pb2.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\stoporders_pb2_grpc.py",
+      "is_importable": false,
+      "classes": 3,
+      "methods": 7,
+      "functions": 8
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\users.py",
+      "is_importable": false,
+      "classes": 28,
+      "methods": 16,
+      "functions": 16
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\users_pb2.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\users_pb2_grpc.py",
+      "is_importable": false,
+      "classes": 3,
+      "methods": 17,
+      "functions": 18
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\utils\\clients.py",
+      "is_importable": false,
+      "classes": 4,
+      "methods": 8,
+      "functions": 8
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\grpc\\utils\\grpc_services.py",
+      "is_importable": false,
+      "classes": 3,
+      "methods": 20,
+      "functions": 22
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\logging.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 7
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\market_data_stream\\async_market_data_stream_manager.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 10,
+      "functions": 10
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\market_data_stream\\market_data_stream_interface.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 11,
+      "functions": 11
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\market_data_stream\\market_data_stream_manager.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 9,
+      "functions": 9
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\market_data_stream\\stream_managers.py",
+      "is_importable": false,
+      "classes": 6,
+      "methods": 15,
+      "functions": 15
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\market_data_stream\\typevars.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\metadata.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\mock_services.py",
+      "is_importable": false,
+      "classes": 2,
+      "methods": 18,
+      "functions": 28
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\retrying\\aio\\client.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\retrying\\aio\\grpc_interceptor.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 3,
+      "functions": 4
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\retrying\\aio\\retry_manager.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 2,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\retrying\\base_retry_manager.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 3,
+      "functions": 3
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\retrying\\settings.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\retrying\\settings_protocol.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\retrying\\sync\\client.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\retrying\\sync\\grpc_interceptor.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 3,
+      "functions": 4
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\retrying\\sync\\retry_manager.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 2,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\sandbox\\async_client.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\sandbox\\client.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\schemas.py",
+      "is_importable": false,
+      "classes": 368,
+      "methods": 11,
+      "functions": 11
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\services.py",
+      "is_importable": false,
+      "classes": 12,
+      "methods": 112,
+      "functions": 112
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\base\\account_manager.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 3,
+      "functions": 3
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\base\\errors.py",
+      "is_importable": false,
+      "classes": 10,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\base\\event.py",
+      "is_importable": false,
+      "classes": 3,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\base\\models.py",
+      "is_importable": false,
+      "classes": 2,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\base\\signal.py",
+      "is_importable": false,
+      "classes": 9,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\base\\signal_executor_base.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 5,
+      "functions": 5
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\base\\strategy_interface.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 3,
+      "functions": 3
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\base\\strategy_settings_base.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\base\\strategy_supervisor.py",
+      "is_importable": false,
+      "classes": 2,
+      "methods": 6,
+      "functions": 6
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\base\\trader_base.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 4,
+      "functions": 4
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\base\\trader_interface.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\moving_average\\plotter.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 7,
+      "functions": 7
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\moving_average\\signal_executor.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 6,
+      "functions": 6
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\moving_average\\strategy.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 18,
+      "functions": 19
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\moving_average\\strategy_settings.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\moving_average\\strategy_state.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 7,
+      "functions": 7
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\moving_average\\supervisor.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 4,
+      "functions": 4
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\moving_average\\trader.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 12,
+      "functions": 13
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\strategies\\plotting\\plotter.py",
+      "is_importable": false,
+      "classes": 2,
+      "methods": 5,
+      "functions": 5
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\typedefs.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 0
+    },
+    {
+      "path": "invest-python-master\\t_tech\\invest\\utils.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 0,
+      "functions": 20
+    },
+    {
+      "path": "invest-python-master\\tests\\caches\\test_instruments_cache.py",
+      "is_importable": false,
+      "classes": 2,
+      "methods": 1,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\tests\\caches\\test_ttl_cache.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 3,
+      "functions": 3
+    },
+    {
+      "path": "invest-python-master\\tests\\conftest.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\tests\\data_loaders\\test_cached_load.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 16,
+      "functions": 25
+    },
+    {
+      "path": "invest-python-master\\tests\\data_loaders\\test_get_all_candles.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 2,
+      "functions": 9
+    },
+    {
+      "path": "invest-python-master\\tests\\data_loaders\\test_round_datetime_range.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "invest-python-master\\tests\\data_loaders\\test_sandbox_cached_load.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\tests\\marketdata\\test_async_marketdata.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 3
+    },
+    {
+      "path": "invest-python-master\\tests\\test_datetime_utils.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\tests\\test_instruments.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 27
+    },
+    {
+      "path": "invest-python-master\\tests\\test_marketdata.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 7
+    },
+    {
+      "path": "invest-python-master\\tests\\test_operations.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 5
+    },
+    {
+      "path": "invest-python-master\\tests\\test_orders.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 5
+    },
+    {
+      "path": "invest-python-master\\tests\\test_orders_canceling\\test_async_orders_canceler.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 5
+    },
+    {
+      "path": "invest-python-master\\tests\\test_orders_canceling\\test_orders_canceler.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 5
+    },
+    {
+      "path": "invest-python-master\\tests\\test_protobuf_to_dataclass.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 3,
+      "functions": 4
+    },
+    {
+      "path": "invest-python-master\\tests\\test_quotation_convert.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 6,
+      "functions": 7
+    },
+    {
+      "path": "invest-python-master\\tests\\test_sandbox.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 16,
+      "functions": 32
+    },
+    {
+      "path": "invest-python-master\\tests\\test_signals.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 3
+    },
+    {
+      "path": "invest-python-master\\tests\\test_stoporders.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 4
+    },
+    {
+      "path": "invest-python-master\\tests\\test_strategies\\test_moving_average\\conftest.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 23
+    },
+    {
+      "path": "invest-python-master\\tests\\test_strategies\\test_moving_average\\test_trader.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 8
+    },
+    {
+      "path": "invest-python-master\\tests\\test_strategies\\test_moving_average\\test_trader_in_sandbox.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 14
+    },
+    {
+      "path": "invest-python-master\\tests\\test_strategies\\test_moving_average\\test_trader_on_real_market_data.py",
+      "is_importable": false,
+      "classes": 1,
+      "methods": 1,
+      "functions": 18
+    },
+    {
+      "path": "invest-python-master\\tests\\test_users.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 7
+    },
+    {
+      "path": "invest-python-master\\tests\\test_utils.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "invest-python-master\\tests\\utils.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 3
+    },
+    {
+      "path": "main.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "run.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 3
+    },
+    {
+      "path": "test_all_methods.py",
+      "is_importable": false,
+      "classes": 2,
+      "methods": 1,
+      "functions": 10
+    },
+    {
+      "path": "trading_bot\\analysis\\adaptive_tp_sl.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 9,
+      "functions": 9
+    },
+    {
+      "path": "trading_bot\\analysis\\advanced_strategy.py",
+      "is_importable": true,
+      "classes": 8,
+      "methods": 19,
+      "functions": 19
+    },
+    {
+      "path": "trading_bot\\analysis\\candle_extractor.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 3,
+      "functions": 3
+    },
+    {
+      "path": "trading_bot\\analysis\\candle_parsers.py",
+      "is_importable": true,
+      "classes": 5,
+      "methods": 11,
+      "functions": 12
+    },
+    {
+      "path": "trading_bot\\analysis\\entry_precision.py",
+      "is_importable": true,
+      "classes": 2,
+      "methods": 10,
+      "functions": 10
+    },
+    {
+      "path": "trading_bot\\analysis\\fundamental_analyzer.py",
+      "is_importable": true,
+      "classes": 4,
+      "methods": 30,
+      "functions": 32
+    },
+    {
+      "path": "trading_bot\\analysis\\fundamental_db.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 12,
+      "functions": 12
+    },
+    {
+      "path": "trading_bot\\analysis\\fundamental_updater.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 12,
+      "functions": 13
+    },
+    {
+      "path": "trading_bot\\analysis\\instrument_filter.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 14,
+      "functions": 16
+    },
+    {
+      "path": "trading_bot\\analysis\\market_analyzer.py",
+      "is_importable": true,
+      "classes": 2,
+      "methods": 6,
+      "functions": 7
+    },
+    {
+      "path": "trading_bot\\analysis\\performance.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 2,
+      "functions": 3
+    },
+    {
+      "path": "trading_bot\\analysis\\pivot_analyzer.py",
+      "is_importable": true,
+      "classes": 3,
+      "methods": 5,
+      "functions": 5
+    },
+    {
+      "path": "trading_bot\\analysis\\score_adjustment\\calculator.py",
+      "is_importable": true,
+      "classes": 2,
+      "methods": 4,
+      "functions": 4
+    },
+    {
+      "path": "trading_bot\\analysis\\score_adjustment\\rules.py",
+      "is_importable": true,
+      "classes": 7,
+      "methods": 10,
+      "functions": 10
+    },
+    {
+      "path": "trading_bot\\analysis\\stock_scanner.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 12,
+      "functions": 19
+    },
+    {
+      "path": "trading_bot\\analysis\\strategy_engine.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 6,
+      "functions": 9
+    },
+    {
+      "path": "trading_bot\\analysis\\technical_analyzer.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 25,
+      "functions": 27
+    },
+    {
+      "path": "trading_bot\\analysis\\validator.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 5,
+      "functions": 6
+    },
+    {
+      "path": "trading_bot\\api\\candles_client.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 5,
+      "functions": 6
+    },
+    {
+      "path": "trading_bot\\api\\tbank_client.py",
+      "is_importable": true,
+      "classes": 2,
+      "methods": 73,
+      "functions": 76
+    },
+    {
+      "path": "trading_bot\\backtest\\backtest.py",
+      "is_importable": true,
+      "classes": 3,
+      "methods": 22,
+      "functions": 23
+    },
+    {
+      "path": "trading_bot\\backtest\\backtest_configs.py",
+      "is_importable": true,
+      "classes": 0,
+      "methods": 0,
+      "functions": 6
+    },
+    {
+      "path": "trading_bot\\backtest\\backtest_runner.py",
+      "is_importable": true,
+      "classes": 0,
+      "methods": 0,
+      "functions": 11
+    },
+    {
+      "path": "trading_bot\\backtest\\parameter_optimizer.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 8,
+      "functions": 10
+    },
+    {
+      "path": "trading_bot\\bot.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 57,
+      "functions": 61
+    },
+    {
+      "path": "trading_bot\\cache\\position_cache.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 4,
+      "functions": 4
+    },
+    {
+      "path": "trading_bot\\cache\\price_cache.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 5,
+      "functions": 5
+    },
+    {
+      "path": "trading_bot\\cache\\ttl_cache.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 15,
+      "functions": 22
+    },
+    {
+      "path": "trading_bot\\cache\\validation_cache.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 4,
+      "functions": 4
+    },
+    {
+      "path": "trading_bot\\config.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 35,
+      "functions": 35
+    },
+    {
+      "path": "trading_bot\\core\\candle_builder.py",
+      "is_importable": true,
+      "classes": 4,
+      "methods": 54,
+      "functions": 55
+    },
+    {
+      "path": "trading_bot\\core\\candle_sync_wrapper.py",
+      "is_importable": true,
+      "classes": 0,
+      "methods": 0,
+      "functions": 7
+    },
+    {
+      "path": "trading_bot\\core\\market_checker.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 6,
+      "functions": 6
+    },
+    {
+      "path": "trading_bot\\core\\moex_client.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 23,
+      "functions": 23
+    },
+    {
+      "path": "trading_bot\\core\\moex_sync_fetcher.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 4,
+      "functions": 4
+    },
+    {
+      "path": "trading_bot\\core\\session_manager.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 9,
+      "functions": 9
+    },
+    {
+      "path": "trading_bot\\core\\settings_manager.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 9,
+      "functions": 9
+    },
+    {
+      "path": "trading_bot\\core\\shutdown_handler.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 5,
+      "functions": 5
+    },
+    {
+      "path": "trading_bot\\core\\trading_loop.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 32,
+      "functions": 34
+    },
+    {
+      "path": "trading_bot\\logger.py",
+      "is_importable": true,
+      "classes": 4,
+      "methods": 18,
+      "functions": 31
+    },
+    {
+      "path": "trading_bot\\models.py",
+      "is_importable": true,
+      "classes": 12,
+      "methods": 45,
+      "functions": 52
+    },
+    {
+      "path": "trading_bot\\monitoring\\drawdown_tracker.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 4,
+      "functions": 6
+    },
+    {
+      "path": "trading_bot\\monitoring\\health_monitor.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 8,
+      "functions": 8
+    },
+    {
+      "path": "trading_bot\\monitoring\\memory_monitor.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 3,
+      "functions": 3
+    },
+    {
+      "path": "trading_bot\\monitoring\\metrics_collector.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 11,
+      "functions": 11
+    },
+    {
+      "path": "trading_bot\\monitoring\\prometheus_metrics.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 15,
+      "functions": 20
+    },
+    {
+      "path": "trading_bot\\monitoring\\watchdog.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 7,
+      "functions": 8
+    },
+    {
+      "path": "trading_bot\\risk\\capital_manager.py",
+      "is_importable": true,
+      "classes": 2,
+      "methods": 9,
+      "functions": 9
+    },
+    {
+      "path": "trading_bot\\risk\\circuit_breaker.py",
+      "is_importable": true,
+      "classes": 3,
+      "methods": 15,
+      "functions": 15
+    },
+    {
+      "path": "trading_bot\\risk\\daily_loss_limit.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 2,
+      "functions": 4
+    },
+    {
+      "path": "trading_bot\\risk\\margin_guard.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 3,
+      "functions": 5
+    },
+    {
+      "path": "trading_bot\\risk\\portfolio_rebalancer.py",
+      "is_importable": true,
+      "classes": 2,
+      "methods": 11,
+      "functions": 12
+    },
+    {
+      "path": "trading_bot\\risk\\position_manager.py",
+      "is_importable": true,
+      "classes": 4,
+      "methods": 56,
+      "functions": 58
+    },
+    {
+      "path": "trading_bot\\risk\\short_controller.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 3,
+      "functions": 5
+    },
+    {
+      "path": "trading_bot\\scripts\\update_fundamental.py",
+      "is_importable": true,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "trading_bot\\telegram\\telegram_bot.py",
+      "is_importable": true,
+      "classes": 2,
+      "methods": 30,
+      "functions": 34
+    },
+    {
+      "path": "trading_bot\\telegram\\telegram_notifier.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 19,
+      "functions": 21
+    },
+    {
+      "path": "trading_bot\\telegram\\telegram_polling.py",
+      "is_importable": true,
+      "classes": 0,
+      "methods": 0,
+      "functions": 33
+    },
+    {
+      "path": "trading_bot\\telegram\\telegram_proxy.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 4,
+      "functions": 5
+    },
+    {
+      "path": "trading_bot\\tests\\test_weekend_trading.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 12,
+      "functions": 13
+    },
+    {
+      "path": "trading_bot\\trading\\order_placement.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 4,
+      "functions": 5
+    },
+    {
+      "path": "trading_bot\\trading\\position_closer.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 16,
+      "functions": 19
+    },
+    {
+      "path": "trading_bot\\trading\\position_opener.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 17,
+      "functions": 19
+    },
+    {
+      "path": "trading_bot\\trading\\position_sizer.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 7,
+      "functions": 8
+    },
+    {
+      "path": "trading_bot\\trading\\pre_market_trader.py",
+      "is_importable": true,
+      "classes": 3,
+      "methods": 17,
+      "functions": 17
+    },
+    {
+      "path": "trading_bot\\trading\\trailing_stop.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 4,
+      "functions": 4
+    },
+    {
+      "path": "trading_bot\\utils\\async_utils.py",
+      "is_importable": true,
+      "classes": 0,
+      "methods": 0,
+      "functions": 1
+    },
+    {
+      "path": "trading_bot\\utils\\figi_resolver.py",
+      "is_importable": true,
+      "classes": 1,
+      "methods": 4,
+      "functions": 5
+    },
+    {
+      "path": "trading_bot\\utils\\helpers.py",
+      "is_importable": true,
+      "classes": 0,
+      "methods": 0,
+      "functions": 5
+    },
+    {
+      "path": "trading_bot\\utils\\memory_utils.py",
+      "is_importable": true,
+      "classes": 0,
+      "methods": 0,
+      "functions": 2
+    },
+    {
+      "path": "trading_bot\\utils\\overnight_manager.py",
+      "is_importable": true,
+      "classes": 2,
+      "methods": 19,
+      "functions": 20
+    },
+    {
+      "path": "trading_bot\\utils\\time_utils.py",
+      "is_importable": true,
+      "classes": 0,
+      "methods": 0,
+      "functions": 32
+    },
+    {
+      "path": "web_server.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 4
+    },
+    {
+      "path": "worker.py",
+      "is_importable": false,
+      "classes": 0,
+      "methods": 0,
+      "functions": 3
+    }
+  ],
+  "broken_methods": []
+}

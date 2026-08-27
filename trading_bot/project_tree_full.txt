@@ -1,0 +1,679 @@
+Структура папок
+Серийный номер тома: 4865-82B6
+C:.
+|   bot.py
+|   config.py
+|   logger.py
+|   models.py
+|   project_tree_full.txt
+|   pyproject.toml
+|   pytest.ini
+|   __init__.py
+|   
++---.pytest_cache
+|   |   .gitignore
+|   |   CACHEDIR.TAG
+|   |   README.md
+|   |   
+|   \---v
+|       \---cache
+|               lastfailed
+|               nodeids
+|               
++---analysis
+|   |   adaptive_tp_sl.py
+|   |   advanced_strategy.py
+|   |   candle_extractor.py
+|   |   candle_parsers.py
+|   |   entry_precision.py
+|   |   fundamental_analyzer.py
+|   |   fundamental_db.py
+|   |   fundamental_updater.py
+|   |   instrument_filter.py
+|   |   market_analyzer.py
+|   |   performance.py
+|   |   pivot_analyzer.py
+|   |   stock_scanner.py
+|   |   strategy_engine.py
+|   |   technical_analyzer.py
+|   |   validator.py
+|   |   __init__.py
+|   |   
+|   +---score_adjustment
+|   |   |   calculator.py
+|   |   |   rules.py
+|   |   |   __init__.py
+|   |   |   
+|   |   \---__pycache__
+|   |           calculator.cpython-311.pyc
+|   |           rules.cpython-311.pyc
+|   |           __init__.cpython-311.pyc
+|   |           
+|   \---__pycache__
+|           adaptive_tp_sl.cpython-311.pyc
+|           candle_extractor.cpython-311.pyc
+|           candle_parsers.cpython-311.pyc
+|           entry_precision.cpython-311.pyc
+|           fundamental_analyzer.cpython-311.pyc
+|           fundamental_db.cpython-311.pyc
+|           fundamental_updater.cpython-311.pyc
+|           instrument_filter.cpython-311.pyc
+|           market_analyzer.cpython-311.pyc
+|           pivot_analyzer.cpython-311.pyc
+|           stock_scanner.cpython-311.pyc
+|           strategy_engine.cpython-311.pyc
+|           technical_analyzer.cpython-311.pyc
+|           validator.cpython-311.pyc
+|           __init__.cpython-311.pyc
+|           
++---api
+|   |   api_gateway.py
+|   |   candles_client.py
+|   |   data_fetcher.py
+|   |   order_emulator.py
+|   |   order_executor.py
+|   |   price_rounder.py
+|   |   rate_limiter.py
+|   |   tbank_client.py
+|   |   tbank_client.py.bak
+|   |   validation_service.py
+|   |   __init__.py
+|   |   
+|   \---__pycache__
+|           api_gateway.cpython-311.pyc
+|           data_fetcher.cpython-311.pyc
+|           order_emulator.cpython-311.pyc
+|           order_executor.cpython-311.pyc
+|           price_rounder.cpython-311.pyc
+|           rate_limiter.cpython-311.pyc
+|           tbank_client.cpython-311.pyc
+|           validation_service.cpython-311.pyc
+|           __init__.cpython-311.pyc
+|           
++---backtest
+|       backtest.py
+|       backtest_configs.py
+|       backtest_runner.py
+|       parameter_optimizer.py
+|       __init__.py
+|       
++---cache
+|   |   position_cache.py
+|   |   price_cache.py
+|   |   ttl_cache.py
+|   |   validation_cache.py
+|   |   __init__.py
+|   |   
+|   \---__pycache__
+|           position_cache.cpython-311.pyc
+|           price_cache.cpython-311.pyc
+|           ttl_cache.cpython-311.pyc
+|           validation_cache.cpython-311.pyc
+|           __init__.cpython-311.pyc
+|           
++---core
+|   |   cache_manager.py
+|   |   candle_builder.py
+|   |   candle_sync_wrapper.py
+|   |   market_checker.py
+|   |   moex_client.py
+|   |   moex_sync_fetcher.py
+|   |   session_manager.py
+|   |   settings_manager.py
+|   |   shutdown_handler.py
+|   |   signal_analyzer.py
+|   |   trading_loop.py
+|   |   trading_orchestrator.py
+|   |   __init__.py
+|   |   
+|   \---__pycache__
+|           cache_manager.cpython-311.pyc
+|           candle_builder.cpython-311.pyc
+|           candle_sync_wrapper.cpython-311.pyc
+|           market_checker.cpython-311.pyc
+|           moex_sync_fetcher.cpython-311.pyc
+|           signal_analyzer.cpython-311.pyc
+|           trading_orchestrator.cpython-311.pyc
+|           __init__.cpython-311.pyc
+|           
++---data
+|       database_manager.py
+|       __init__.py
+|       
++---database
+|       schema_fundamental.sql
+|       
++---diagnostic
+|   |   test_position_opening.py
+|   |   
+|   \---__pycache__
+|           test_position_opening.cpython-311-pytest-9.1.1.pyc
+|           
++---docs
+|   |   examples.md
+|   |   robots.md
+|   |   
+|   \---api
+|           clients.md
+|           
++---examples
+|   |   all_candles.py
+|   |   async_all_candles.py
+|   |   async_client.py
+|   |   async_get_candles_with_limit.py
+|   |   async_get_insider_deals.py
+|   |   async_get_last_prices.py
+|   |   async_get_market_values.py
+|   |   async_get_orders.py
+|   |   async_get_risk_rates.py
+|   |   async_get_sandbox_max_lots.py
+|   |   async_get_signals.py
+|   |   async_get_strategies.py
+|   |   async_get_tech_analysis.py
+|   |   async_get_trading_statuses.py
+|   |   async_indicatives.py
+|   |   async_instrument_favorites.py
+|   |   async_operations_stream.py
+|   |   async_order_state_stream.py
+|   |   async_post_order_async.py
+|   |   async_retrying_client.py
+|   |   async_stream_client.py
+|   |   cancel_orders.py
+|   |   client.py
+|   |   download_all_candles.py
+|   |   easy_async_stream_client.py
+|   |   easy_stream_client.py
+|   |   get_active_orders.py
+|   |   get_candles_with_limit.py
+|   |   get_last_prices.py
+|   |   get_last_trades.py
+|   |   get_market_values.py
+|   |   get_operations_by_cursor.py
+|   |   get_orders.py
+|   |   get_risk_rates.py
+|   |   get_sandbox_max_lots.py
+|   |   get_signals.py
+|   |   get_strategies.py
+|   |   get_tech_analysis.py
+|   |   get_trading_statuses.py
+|   |   instrument_cache.py
+|   |   instrument_cache_warmup.py
+|   |   logger.py
+|   |   market_order_stop_order.py
+|   |   max_lots.py
+|   |   open_sandbox_account.py
+|   |   operations_stream.py
+|   |   order_price.py
+|   |   order_state_stream.py
+|   |   porfolio_stream_client.py
+|   |   positions_stream.py
+|   |   post_order.py
+|   |   post_order_async.py
+|   |   README.md
+|   |   retrying_client.py
+|   |   sandbox_client.py
+|   |   stream_client.py
+|   |   trailing_stop.py
+|   |   wiseplat_cancel_all_stop_orders.py
+|   |   wiseplat_create_take_profit_stop_order.py
+|   |   wiseplat_get_figi_for_ticker.py
+|   |   wiseplat_live_strategy_print_ohlcv.py
+|   |   wiseplat_set_get_sandbox_balance.py
+|   |   __init__.py
+|   |   
+|   +---instruments
+|   |       async_get_assets.py
+|   |       async_get_asset_reports.py
+|   |       async_get_bonds.py
+|   |       async_get_bond_events.py
+|   |       async_get_consensus_forecasts.py
+|   |       async_get_forecast_by.py
+|   |       async_news.py
+|   |       async_structured_notes.py
+|   |       async_structured_notes_by.py
+|   |       get_assets.py
+|   |       get_asset_fundamentals.py
+|   |       get_asset_reports.py
+|   |       get_bonds.py
+|   |       get_bond_events.py
+|   |       get_brands.py
+|   |       get_consensus_forecasts.py
+|   |       get_dfas.py
+|   |       get_dfa_by.py
+|   |       get_forecast_by.py
+|   |       get_insider_deals.py
+|   |       get_news.py
+|   |       indicatives.py
+|   |       instruments.py
+|   |       instrument_favorites.py
+|   |       instrument_find_by_ticker.py
+|   |       options.py
+|   |       structured_notes.py
+|   |       structured_notes_by.py
+|   |       
+|   +---sandbox
+|   |   |   async_sandbox_get_order_price.py
+|   |   |   sandbox_cancel_stop_order.py
+|   |   |   sandbox_get_accounts.py
+|   |   |   sandbox_get_order_price.py
+|   |   |   sandbox_get_stop_orders.py
+|   |   |   sandbox_post_stop_order.py
+|   |   |   __init__.py
+|   |   |   
+|   |   \---__pycache__
+|   |           sandbox_cancel_stop_order.cpython-311.pyc
+|   |           sandbox_get_order_price.cpython-311.pyc
+|   |           sandbox_get_stop_orders.cpython-311.pyc
+|   |           sandbox_post_stop_order.cpython-311.pyc
+|   |           __init__.cpython-311.pyc
+|   |           
+|   +---strategies
+|   |       moving_average.py
+|   |       param-search.ipynb
+|   |       real-time-render.ipynb
+|   |       
+|   +---users
+|   |       async_currency_transfer.py
+|   |       async_get_bank_accounts.py
+|   |       async_pay_in.py
+|   |       currency_transfer.py
+|   |       get_bank_accounts.py
+|   |       get_user_info.py
+|   |       pay_in.py
+|   |       
+|   \---__pycache__
+|           __init__.cpython-311.pyc
+|           
++---logs
+|       trading_bot.log
+|       
++---monitoring
+|       health_monitor.py
+|       memory_monitor.py
+|       metrics_collector.py
+|       prometheus_metrics.py
+|       watchdog.py
+|       __init__.py
+|       
++---protos
+|   \---t_tech
+|       \---invest
+|           \---grpc
+|               |   common.proto
+|               |   instruments.proto
+|               |   marketdata.proto
+|               |   operations.proto
+|               |   orders.proto
+|               |   sandbox.proto
+|               |   signals.proto
+|               |   stoporders.proto
+|               |   users.proto
+|               |   
+|               \---google
+|                   \---api
+|                           field_behavior.proto
+|                           
++---risk
+|   |   capital_manager.py
+|   |   circuit_breaker.py
+|   |   daily_loss_limit.py
+|   |   margin_guard.py
+|   |   portfolio_rebalancer.py
+|   |   position_manager.py
+|   |   position_manager.py.bak
+|   |   position_manager_refactored.py
+|   |   short_controller.py
+|   |   __init__.py
+|   |   
+|   \---__pycache__
+|           capital_manager.cpython-311.pyc
+|           circuit_breaker.cpython-311.pyc
+|           daily_loss_limit.cpython-311.pyc
+|           margin_guard.cpython-311.pyc
+|           portfolio_rebalancer.cpython-311.pyc
+|           position_manager.cpython-311.pyc
+|           short_controller.cpython-311.pyc
+|           __init__.cpython-311.pyc
+|           
++---scripts
+|   |   download_protos.py
+|   |   noxfile.py
+|   |   update_fundamental.py
+|   |   update_issue_templates.py
+|   |   update_package_version.py
+|   |   version.py
+|   |   __init__.py
+|   |   
+|   \---generate_models
+|       |   __init__.py
+|       |   __main__.py
+|       |   
+|       \---code_generators
+|               annotation_generator.py
+|               base_generators.py
+|               base_service_source_generator.py
+|               constants.py
+|               enum_generator.py
+|               file_generator.py
+|               generators_of_async_methods.py
+|               generators_of_sync_methods.py
+|               imports_resolver.py
+|               message_class_field_generator.py
+|               package_generator.py
+|               service_generators.py
+|               service_method_generator.py
+|               __init__.py
+|               
++---telegram
+|   |   telegram_bot.py
+|   |   telegram_notifier.py
+|   |   telegram_polling.py
+|   |   telegram_proxy.py
+|   |   __init__.py
+|   |   
+|   \---__pycache__
+|           telegram_bot.cpython-311.pyc
+|           telegram_notifier.cpython-311.pyc
+|           telegram_proxy.cpython-311.pyc
+|           __init__.cpython-311.pyc
+|           
++---tests
+|   |   conftest.py
+|   |   test_datetime_utils.py
+|   |   test_instruments.py
+|   |   test_marketdata.py
+|   |   test_operations.py
+|   |   test_orders.py
+|   |   test_protobuf_to_dataclass.py
+|   |   test_quotation_convert.py
+|   |   test_sandbox.py
+|   |   test_signals.py
+|   |   test_stoporders.py
+|   |   test_users.py
+|   |   test_utils.py
+|   |   test_weekend_trading.py
+|   |   utils.py
+|   |   __init__.py
+|   |   
+|   +---caches
+|   |   |   test_instruments_cache.py
+|   |   |   test_ttl_cache.py
+|   |   |   __init__.py
+|   |   |   
+|   |   \---__pycache__
+|   |           test_instruments_cache.cpython-311-pytest-9.1.1.pyc
+|   |           test_ttl_cache.cpython-311-pytest-9.1.1.pyc
+|   |           __init__.cpython-311.pyc
+|   |           
+|   +---data_loaders
+|   |   |   test_cached_load.py
+|   |   |   test_get_all_candles.py
+|   |   |   test_round_datetime_range.py
+|   |   |   test_sandbox_cached_load.py
+|   |   |   __init__.py
+|   |   |   
+|   |   \---__pycache__
+|   |           test_cached_load.cpython-311-pytest-9.1.1.pyc
+|   |           test_get_all_candles.cpython-311-pytest-9.1.1.pyc
+|   |           test_round_datetime_range.cpython-311-pytest-9.1.1.pyc
+|   |           test_sandbox_cached_load.cpython-311-pytest-9.1.1.pyc
+|   |           __init__.cpython-311.pyc
+|   |           
+|   +---marketdata
+|   |   |   test_async_marketdata.py
+|   |   |   __init__.py
+|   |   |   
+|   |   \---__pycache__
+|   |           test_async_marketdata.cpython-311-pytest-9.1.1.pyc
+|   |           __init__.cpython-311.pyc
+|   |           
+|   +---test_orders_canceling
+|   |   |   test_async_orders_canceler.py
+|   |   |   test_orders_canceler.py
+|   |   |   __init__.py
+|   |   |   
+|   |   \---__pycache__
+|   |           test_async_orders_canceler.cpython-311-pytest-9.1.1.pyc
+|   |           test_orders_canceler.cpython-311-pytest-9.1.1.pyc
+|   |           __init__.cpython-311.pyc
+|   |           
+|   +---test_strategies
+|   |   |   __init__.py
+|   |   |   
+|   |   +---test_moving_average
+|   |   |   |   conftest.py
+|   |   |   |   test_trader.py
+|   |   |   |   test_trader_in_sandbox.py
+|   |   |   |   test_trader_on_real_market_data.py
+|   |   |   |   __init__.py
+|   |   |   |   
+|   |   |   \---__pycache__
+|   |   |           conftest.cpython-311-pytest-9.1.1.pyc
+|   |   |           test_trader.cpython-311-pytest-9.1.1.pyc
+|   |   |           test_trader_in_sandbox.cpython-311-pytest-9.1.1.pyc
+|   |   |           test_trader_on_real_market_data.cpython-311-pytest-9.1.1.pyc
+|   |   |           __init__.cpython-311.pyc
+|   |   |           
+|   |   \---__pycache__
+|   |           __init__.cpython-311.pyc
+|   |           
+|   \---__pycache__
+|           conftest.cpython-311-pytest-9.1.1.pyc
+|           test_datetime_utils.cpython-311-pytest-9.1.1.pyc
+|           test_instruments.cpython-311-pytest-9.1.1.pyc
+|           test_marketdata.cpython-311-pytest-9.1.1.pyc
+|           test_operations.cpython-311-pytest-9.1.1.pyc
+|           test_orders.cpython-311-pytest-9.1.1.pyc
+|           test_protobuf_to_dataclass.cpython-311-pytest-9.1.1.pyc
+|           test_quotation_convert.cpython-311-pytest-9.1.1.pyc
+|           test_sandbox.cpython-311-pytest-9.1.1.pyc
+|           test_signals.cpython-311-pytest-9.1.1.pyc
+|           test_stoporders.cpython-311-pytest-9.1.1.pyc
+|           test_users.cpython-311-pytest-9.1.1.pyc
+|           test_utils.cpython-311-pytest-9.1.1.pyc
+|           test_weekend_trading.cpython-311-pytest-9.1.1.pyc
+|           utils.cpython-311.pyc
+|           __init__.cpython-311.pyc
+|           
++---trading
+|   |   order_placement.py
+|   |   position_closer.py
+|   |   position_opener.py
+|   |   position_sizer.py
+|   |   pre_market_trader.py
+|   |   trailing_stop.py
+|   |   __init__.py
+|   |   
+|   \---__pycache__
+|           order_placement.cpython-311.pyc
+|           position_closer.cpython-311.pyc
+|           position_opener.cpython-311.pyc
+|           position_sizer.cpython-311.pyc
+|           pre_market_trader.cpython-311.pyc
+|           __init__.cpython-311.pyc
+|           
++---t_tech
+|   |   __init__.py
+|   |   
+|   \---invest
+|       |   async_services.py
+|       |   candle_getter_protocol.py
+|       |   channels.py
+|       |   clients.py
+|       |   constants.py
+|       |   exceptions.py
+|       |   logging.py
+|       |   metadata.py
+|       |   mock_services.py
+|       |   py.typed
+|       |   schemas.py
+|       |   services.py
+|       |   typedefs.py
+|       |   utils.py
+|       |   _errors.py
+|       |   _error_hub.py
+|       |   _grpc_helpers.py
+|       |   __init__.py
+|       |   
+|       +---caching
+|       |   |   overrides.py
+|       |   |   __init__.py
+|       |   |   
+|       |   +---instruments_cache
+|       |   |       cache.py
+|       |   |       __init__.py
+|       |   |       
+|       |   \---market_data_cache
+|       |           cache.py
+|       |           cache_settings.py
+|       |           datetime_range.py
+|       |           instrument_date_range_market_data.py
+|       |           instrument_market_data_storage.py
+|       |           interface.py
+|       |           serialization.py
+|       |           __init__.py
+|       |           
+|       +---certs
+|       |       RussianTrustedRootCA.pem
+|       |       __init__.py
+|       |       
+|       +---grpc
+|       |   |   base_service.py
+|       |   |   common.py
+|       |   |   common_pb2.py
+|       |   |   common_pb2.pyi
+|       |   |   common_pb2_grpc.py
+|       |   |   instruments.py
+|       |   |   instruments_pb2.py
+|       |   |   instruments_pb2.pyi
+|       |   |   instruments_pb2_grpc.py
+|       |   |   marketdata.py
+|       |   |   marketdata_pb2.py
+|       |   |   marketdata_pb2.pyi
+|       |   |   marketdata_pb2_grpc.py
+|       |   |   operations.py
+|       |   |   operations_pb2.py
+|       |   |   operations_pb2.pyi
+|       |   |   operations_pb2_grpc.py
+|       |   |   orders.py
+|       |   |   orders_pb2.py
+|       |   |   orders_pb2.pyi
+|       |   |   orders_pb2_grpc.py
+|       |   |   sandbox.py
+|       |   |   sandbox_pb2.py
+|       |   |   sandbox_pb2.pyi
+|       |   |   sandbox_pb2_grpc.py
+|       |   |   schemas.py
+|       |   |   signals.py
+|       |   |   signals_pb2.py
+|       |   |   signals_pb2.pyi
+|       |   |   signals_pb2_grpc.py
+|       |   |   stoporders.py
+|       |   |   stoporders_pb2.py
+|       |   |   stoporders_pb2.pyi
+|       |   |   stoporders_pb2_grpc.py
+|       |   |   users.py
+|       |   |   users_pb2.py
+|       |   |   users_pb2.pyi
+|       |   |   users_pb2_grpc.py
+|       |   |   _quotation_patch.py
+|       |   |   __init__.py
+|       |   |   
+|       |   +---google
+|       |   |   \---api
+|       |   |           field_behavior.py
+|       |   |           field_behavior_pb2.py
+|       |   |           field_behavior_pb2.pyi
+|       |   |           field_behavior_pb2_grpc.py
+|       |   |           
+|       |   \---utils
+|       |           clients.py
+|       |           grpc_services.py
+|       |           __init__.py
+|       |           
+|       +---market_data_stream
+|       |       async_market_data_stream_manager.py
+|       |       market_data_stream_interface.py
+|       |       market_data_stream_manager.py
+|       |       stream_managers.py
+|       |       typevars.py
+|       |       __init__.py
+|       |       
+|       +---retrying
+|       |   |   base_retry_manager.py
+|       |   |   settings.py
+|       |   |   settings_protocol.py
+|       |   |   __init__.py
+|       |   |   
+|       |   +---aio
+|       |   |       client.py
+|       |   |       grpc_interceptor.py
+|       |   |       retry_manager.py
+|       |   |       __init__.py
+|       |   |       
+|       |   \---sync
+|       |           client.py
+|       |           grpc_interceptor.py
+|       |           retry_manager.py
+|       |           __init__.py
+|       |           
+|       +---sandbox
+|       |       async_client.py
+|       |       client.py
+|       |       __init__.py
+|       |       
+|       \---strategies
+|           |   __init__.py
+|           |   
+|           +---base
+|           |       account_manager.py
+|           |       errors.py
+|           |       event.py
+|           |       models.py
+|           |       signal.py
+|           |       signal_executor_base.py
+|           |       strategy_interface.py
+|           |       strategy_settings_base.py
+|           |       strategy_supervisor.py
+|           |       trader_base.py
+|           |       trader_interface.py
+|           |       __init__.py
+|           |       
+|           +---moving_average
+|           |       plotter.py
+|           |       signal_executor.py
+|           |       strategy.py
+|           |       strategy_settings.py
+|           |       strategy_state.py
+|           |       supervisor.py
+|           |       trader.py
+|           |       __init__.py
+|           |       
+|           \---plotting
+|                   plotter.py
+|                   __init__.py
+|                   
++---utils
+|   |   async_utils.py
+|   |   figi_resolver.py
+|   |   helpers.py
+|   |   memory_utils.py
+|   |   overnight_manager.py
+|   |   time_utils.py
+|   |   __init__.py
+|   |   
+|   \---__pycache__
+|           async_utils.cpython-311.pyc
+|           figi_resolver.cpython-311.pyc
+|           helpers.cpython-311.pyc
+|           overnight_manager.cpython-311.pyc
+|           time_utils.cpython-311.pyc
+|           __init__.cpython-311.pyc
+|           
+\---__pycache__
+        bot.cpython-311.pyc
+        config.cpython-311.pyc
+        logger.cpython-311.pyc
+        models.cpython-311.pyc
+        __init__.cpython-311.pyc
+        

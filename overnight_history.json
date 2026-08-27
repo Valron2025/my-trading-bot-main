@@ -1,0 +1,326 @@
+{
+  "history": [
+    {
+      "timestamp": "2026-08-23T17:01:17.630158+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.2%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.225490196078427
+    },
+    {
+      "timestamp": "2026-08-23T17:31:23.307617+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.2%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.1642156862745177
+    },
+    {
+      "timestamp": "2026-08-23T18:01:28.608106+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.3%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.2867647058823581
+    },
+    {
+      "timestamp": "2026-08-23T18:31:35.001644+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.5%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.4705882352941297
+    },
+    {
+      "timestamp": "2026-08-23T19:01:38.088274+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.2%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.1642156862745177
+    },
+    {
+      "timestamp": "2026-08-23T19:34:44.874917+03:00",
+      "ticker": "MOEX",
+      "action": "CLOSE",
+      "reason": "убыток -0.0%, прогноз неопределённый",
+      "fee": 8.73,
+      "expected_move": -0.0,
+      "confidence": 80.0,
+      "profit_pct": -0.04611634495027446
+    },
+    {
+      "timestamp": "2026-08-23T19:34:45.718704+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.2%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.1642156862745177
+    },
+    {
+      "timestamp": "2026-08-23T20:05:10.348220+03:00",
+      "ticker": "MOEX",
+      "action": "CLOSE",
+      "reason": "убыток -0.0%, прогноз неопределённый",
+      "fee": 8.73,
+      "expected_move": -0.0,
+      "confidence": 80.0,
+      "profit_pct": -0.04611634495027446
+    },
+    {
+      "timestamp": "2026-08-23T20:05:11.145215+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.2%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.1642156862745177
+    },
+    {
+      "timestamp": "2026-08-23T20:05:12.052066+03:00",
+      "ticker": "DATA",
+      "action": "CLOSE",
+      "reason": "убыток -0.1%, прогноз неопределённый",
+      "fee": 1.6,
+      "expected_move": 0.02,
+      "confidence": 80.0,
+      "profit_pct": -0.09808729769494641
+    },
+    {
+      "timestamp": "2026-08-23T20:35:31.843956+03:00",
+      "ticker": "MOEX",
+      "action": "CLOSE",
+      "reason": "убыток -0.0%, прогноз неопределённый",
+      "fee": 8.73,
+      "expected_move": -0.0,
+      "confidence": 80.0,
+      "profit_pct": -0.04611634495027446
+    },
+    {
+      "timestamp": "2026-08-23T20:35:32.641346+03:00",
+      "ticker": "DATA",
+      "action": "CLOSE",
+      "reason": "убыток -0.1%, прогноз неопределённый",
+      "fee": 1.6,
+      "expected_move": 0.03,
+      "confidence": 80.0,
+      "profit_pct": -0.09808729769494641
+    },
+    {
+      "timestamp": "2026-08-23T20:35:33.485327+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.0%, прогноз неопределённый",
+      "fee": 11.03,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.0018785222291695
+    },
+    {
+      "timestamp": "2026-08-23T21:05:53.618113+03:00",
+      "ticker": "MOEX",
+      "action": "CLOSE",
+      "reason": "убыток -0.0%, прогноз неопределённый",
+      "fee": 8.73,
+      "expected_move": -0.0,
+      "confidence": 80.0,
+      "profit_pct": -0.04611634495027446
+    },
+    {
+      "timestamp": "2026-08-23T21:05:54.633866+03:00",
+      "ticker": "DATA",
+      "action": "CLOSE",
+      "reason": "убыток -0.1%, прогноз неопределённый",
+      "fee": 1.6,
+      "expected_move": 0.03,
+      "confidence": 80.0,
+      "profit_pct": -0.09808729769494641
+    },
+    {
+      "timestamp": "2026-08-23T21:05:55.491924+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.0%, прогноз неопределённый",
+      "fee": 11.03,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.0018785222291695
+    },
+    {
+      "timestamp": "2026-08-23T21:35:59.755222+03:00",
+      "ticker": "MOEX",
+      "action": "CLOSE",
+      "reason": "убыток -0.0%, прогноз неопределённый",
+      "fee": 8.73,
+      "expected_move": -0.01,
+      "confidence": 80.0,
+      "profit_pct": -0.04611634495027446
+    },
+    {
+      "timestamp": "2026-08-23T21:36:00.536776+03:00",
+      "ticker": "DATA",
+      "action": "CLOSE",
+      "reason": "убыток -0.1%, прогноз неопределённый",
+      "fee": 1.6,
+      "expected_move": 0.03,
+      "confidence": 80.0,
+      "profit_pct": -0.09808729769494641
+    },
+    {
+      "timestamp": "2026-08-23T21:36:01.334933+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.2%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.1642156862745177
+    },
+    {
+      "timestamp": "2026-08-23T22:06:16.132679+03:00",
+      "ticker": "MOEX",
+      "action": "CLOSE",
+      "reason": "убыток -0.0%, прогноз неопределённый",
+      "fee": 8.73,
+      "expected_move": -0.0,
+      "confidence": 80.0,
+      "profit_pct": -0.04611634495027446
+    },
+    {
+      "timestamp": "2026-08-23T22:06:16.913482+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.2%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.1642156862745177
+    },
+    {
+      "timestamp": "2026-08-23T22:06:17.774306+03:00",
+      "ticker": "DATA",
+      "action": "CLOSE",
+      "reason": "убыток -0.1%, прогноз неопределённый",
+      "fee": 1.6,
+      "expected_move": 0.03,
+      "confidence": 80.0,
+      "profit_pct": -0.09808729769494641
+    },
+    {
+      "timestamp": "2026-08-23T22:36:33.618538+03:00",
+      "ticker": "MOEX",
+      "action": "CLOSE",
+      "reason": "убыток -0.0%, прогноз неопределённый",
+      "fee": 8.73,
+      "expected_move": -0.0,
+      "confidence": 80.0,
+      "profit_pct": -0.04611634495027446
+    },
+    {
+      "timestamp": "2026-08-23T22:36:34.337201+03:00",
+      "ticker": "DATA",
+      "action": "CLOSE",
+      "reason": "убыток -0.1%, прогноз неопределённый",
+      "fee": 1.6,
+      "expected_move": 0.03,
+      "confidence": 80.0,
+      "profit_pct": -0.09808729769494641
+    },
+    {
+      "timestamp": "2026-08-23T22:36:35.074681+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.2%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.1642156862745177
+    },
+    {
+      "timestamp": "2026-08-23T23:06:48.361229+03:00",
+      "ticker": "MOEX",
+      "action": "CLOSE",
+      "reason": "убыток -0.0%, прогноз неопределённый",
+      "fee": 8.73,
+      "expected_move": -0.0,
+      "confidence": 80.0,
+      "profit_pct": -0.04611634495027446
+    },
+    {
+      "timestamp": "2026-08-23T23:06:49.411686+03:00",
+      "ticker": "DATA",
+      "action": "CLOSE",
+      "reason": "убыток -0.1%, прогноз неопределённый",
+      "fee": 1.6,
+      "expected_move": 0.03,
+      "confidence": 80.0,
+      "profit_pct": -0.09808729769494641
+    },
+    {
+      "timestamp": "2026-08-23T23:06:50.340791+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.2%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.1642156862745177
+    },
+    {
+      "timestamp": "2026-08-23T23:37:04.322348+03:00",
+      "ticker": "MOEX",
+      "action": "CLOSE",
+      "reason": "убыток -0.0%, прогноз неопределённый",
+      "fee": 8.73,
+      "expected_move": -0.0,
+      "confidence": 80.0,
+      "profit_pct": -0.04611634495027446
+    },
+    {
+      "timestamp": "2026-08-23T23:37:05.134692+03:00",
+      "ticker": "DATA",
+      "action": "CLOSE",
+      "reason": "убыток -0.1%, прогноз неопределённый",
+      "fee": 1.6,
+      "expected_move": 0.02,
+      "confidence": 80.0,
+      "profit_pct": -0.09808729769494641
+    },
+    {
+      "timestamp": "2026-08-23T23:37:06.057779+03:00",
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "reason": "убыток -1.2%, прогноз неопределённый",
+      "fee": 11.27,
+      "expected_move": 0.01,
+      "confidence": 80.0,
+      "profit_pct": -1.1642156862745177
+    }
+  ],
+  "stats": {
+    "total_decisions": 31,
+    "held_count": 0,
+    "closed_count": 31,
+    "avg_fee": 0,
+    "success_rate": 0,
+    "last_decision": {
+      "ticker": "AFLT",
+      "action": "CLOSE",
+      "timestamp": "2026-08-23T23:37:06.057779+03:00"
+    }
+  }
+}
